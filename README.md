@@ -23,7 +23,13 @@ No Ensino Médio, no Centro Educacional 01 do Guará, recebi cinco certificados 
 | Aluno Destaque | 2º bimestre de 2026 | Excelente rendimento nas avaliações |
 | Estudante Destaque | Ano letivo de 2026 | Excelente desempenho em todas as disciplinas |
 
-Todos os certificados foram concedidos pelo Centro Educacional 01 do Guará. As imagens estão na página do portfólio (`index.html`), com ampliação ao clicar.
+Todos os certificados de Estudante Destaque foram concedidos pelo Centro Educacional 01 do Guará. As imagens estão na página do portfólio (`index.html`), com ampliação ao clicar.
+
+## Eventos e participações
+
+| Evento | Período | Local |
+| --- | --- | --- |
+| 10ª Semana da Química — participação com êxito | 9 a 11 de junho de 2026 | Brasília — DF |
 
 ## Áreas de estudo e interesses
 
